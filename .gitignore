@@ -1,0 +1,26 @@
+# Secrets
+.env
+research/
+.claude/
+data/
+guardrails/
+
+# temp files
+temp/
+
+# Claude Code project instructions
+CLAUDE.md
+
+# Python virtual environment
+.venv/
+
+# JetBrains IDE
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

@@ -1,0 +1,6 @@
+models:
+  - type: main
+    engine: openai
+    model: qwen/qwen3-30b-a3b-instruct-2507
+    parameters:
+      base_url: "https://openrouter.ai/api/v1"

@@ -1,0 +1,32 @@
+nemoguardrails
+groq
+langchain-openai
+pandas
+requests
+openai
+langchain
+langchain-community
+
+# personal dev tools
+ipywidgets
+tqdm
+openpyxl
+
+# PII redaction output rail
+presidio-analyzer
+presidio-anonymizer
+# also run: python -m spacy download en_core_web_lg
+
+# RAG
+chromadb
+sentence-transformers
+ragas
+qdrant-client
+pywin32 # only due to qdrant-client needing it
+fastembed
+
+# Generation
+llama-index-core
+llama-index-vector-stores-qdrant
+llama-index-embeddings-fastembed
+llama-index-llms-openai
